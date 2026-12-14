@@ -1,0 +1,23 @@
+// SPDX-License-Identifier: MIT
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({ executablePath: 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe', headless: true });
+const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+const errs=[]; p.on('pageerror', e=>{errs.push(String(e)); console.log('[pageerror]', String(e));}); p.on('console', m=>{ if(m.type()==='error') { errs.push(m.text()); console.log('[console]', m.text()); } });
+await p.goto('http://127.0.0.1:5173/', { waitUntil: 'networkidle' });
+await p.waitForTimeout(2200);
+await p.locator('.topbar-export').click();
+await p.waitForTimeout(1000);
+await p.screenshot({ path: '_research/shots/30-export-pdf.png' });
+console.log('modal classes:', await p.locator('.export-modal, [role=dialog]').first().getAttribute('class').catch(()=>'?'));
+console.log('tabs:', await p.locator('[role=tab]').allInnerTexts());
+await p.locator('[role=tab]', { hasText: '高清 PNG' }).click();
+await p.waitForTimeout(500);
+await p.screenshot({ path: '_research/shots/31-export-png.png' });
+await p.locator('[role=tab]', { hasText: '矢量与数据' }).click();
+await p.waitForTimeout(500);
+await p.screenshot({ path: '_research/shots/32-export-data.png' });
+await p.locator('[role=tab]', { hasText: '硬件与设备' }).click();
+await p.waitForTimeout(500);
+await p.screenshot({ path: '_research/shots/33-export-hw.png' });
+console.log('errors', errs.length);
+await b.close();

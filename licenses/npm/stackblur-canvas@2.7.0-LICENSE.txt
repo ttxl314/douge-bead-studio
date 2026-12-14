@@ -1,0 +1,5 @@
+Package: stackblur-canvas@2.7.0
+License (package.json): MIT
+Repository: https://github.com/flozz/StackBlur.git
+
+该包未随 npm 包附带独立 LICENSE 文件；以上为 package.json 声明，完整许可见包仓库。

@@ -1,0 +1,5 @@
+Package: isarray@1.0.0
+License (package.json): MIT
+Repository: git://github.com/juliangruber/isarray.git
+
+该包未随 npm 包附带独立 LICENSE 文件；以上为 package.json 声明，完整许可见包仓库。

@@ -1,0 +1,49 @@
+/* SPDX-License-Identifier: MIT */
+:root {
+  /* 纸感与墨色 */
+  --paper: #f4efe4;
+  --paper-deep: #ebe2d2;
+  --card: #fffdf8;
+  --card-translucent: rgba(255, 253, 248, 0.86);
+  --ink: #231f1a;
+  --ink-soft: #4d453b;
+  --muted: #857b6d;
+  --faint: #a89e90;
+  --line: #e3dac9;
+  --line-strong: #cec2ae;
+
+  /* 品牌色 */
+  --accent: #e45a3b;
+  --accent-dark: #c8482c;
+  --accent-soft: #fbe8e1;
+  --accent-softer: #fdf3ee;
+  --sage: #2f7a68;
+  --sage-dark: #235e50;
+  --sage-soft: #e6f0ec;
+  --gold: #f2c14e;
+  --gold-soft: #fbf1d6;
+  --danger: #b93a2b;
+  --danger-soft: #fbeae7;
+  --ok: #2f7a68;
+
+  /* 形状 */
+  --radius-xl: 24px;
+  --radius-lg: 18px;
+  --radius: 14px;
+  --radius-sm: 10px;
+  --radius-xs: 7px;
+  --shadow-xs: 0 1px 2px rgba(35, 31, 26, 0.04);
+  --shadow-sm: 0 1px 2px rgba(35, 31, 26, 0.04), 0 10px 28px -22px rgba(35, 31, 26, 0.45);
+  --shadow-md: 0 2px 4px rgba(35, 31, 26, 0.05), 0 24px 60px -32px rgba(35, 31, 26, 0.48);
+  --shadow-pop: 0 30px 90px -34px rgba(35, 31, 26, 0.55);
+
+  /* 字体 */
+  --font-sans: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif;
+  --font-serif: 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', serif;
+  --font-mono: 'IBM Plex Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, monospace;
+
+  /* 布局 */
+  --header-h: 68px;
+  --left-w: 320px;
+  --right-w: 336px;
+}

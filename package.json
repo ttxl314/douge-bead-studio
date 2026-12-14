@@ -1,0 +1,46 @@
+{
+  "name": "douge-bead-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "豆格 · 拼豆图纸转换器 —— 把任意图片变成可拼、可印、可交给硬件识别的拼豆图纸",
+  "author": "ttxl314",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ttxl314/douge-bead-studio.git"
+  },
+  "homepage": "https://github.com/ttxl314/douge-bead-studio#readme",
+  "bugs": {
+    "url": "https://github.com/ttxl314/douge-bead-studio/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc -b && vite build",
+    "build:single": "tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "data:build": "node scripts/build-data.mjs",
+    "e2e": "npm run build && node tests/e2e/run.mjs && node tests/e2e/mobile.mjs",
+    "licenses:collect": "node scripts/collect-licenses.mjs",
+    "check:publish": "node scripts/check-publish.mjs"
+  },
+  "dependencies": {
+    "jspdf": "^4.2.1",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright-core": "^1.66.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  }
+}
